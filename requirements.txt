@@ -1,0 +1,6 @@
+# 本库零第三方依赖（仅 Python 标准库：random / collections / typing / argparse 等）
+# Python 3.8+ 即可直接运行，无需 pip install 任何包。
+#
+# 如果希望以包形式安装：
+#   pip install -e .
+# （需要先补 pyproject.toml 打包配置）

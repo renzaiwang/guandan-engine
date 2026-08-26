@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 数据与调试产物（本仓库仅算法代码，不含任何图像/数据）
+*.png
+*.jpg
+*.jpeg
+*.sim.json
+*.log
